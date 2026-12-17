@@ -1,0 +1,31 @@
+---
+---
+
+@import "minima";
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #222;
+  background: #fbfaf7;
+}
+
+.site-header {
+  border-top: 4px solid #0f766e;
+  background: #fff;
+}
+
+.site-title, .site-title:visited,
+.page-heading, .post-title, .post-list-heading {
+  font-family: system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+a, a:visited { color: #0f766e; }
+
+.post-list > li {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e5e2da;
+}
